@@ -1,0 +1,27 @@
+﻿@inject EventEase.Services.SessionService Session
+
+<h3>Attendance Tracker</h3>
+
+@if (Session.UserName == null)
+{
+    <p>No active session. Please register first.</p>
+}
+else
+{
+    <p><strong>User:</strong> @Session.UserName (@Session.UserEmail)</p>
+
+    <h4>Registered Events:</h4>
+    @if (Session.RegisteredEvents.Any())
+    {
+        <ul>
+            @foreach (var evt in Session.RegisteredEvents)
+            {
+                <li>@evt</li>
+            }
+        </ul>
+    }
+    else
+    {
+        <p>No events registered yet.</p>
+    }
+}

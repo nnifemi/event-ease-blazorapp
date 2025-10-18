@@ -1,0 +1,19 @@
+﻿
+
+@page "/events"
+@using EventEase.Components
+
+<h1>Upcoming Events</h1>
+
+<EventCard EventName="Tech Conference 2025"
+           EventDate="@DateTime.Now.AddDays(7)"
+           EventLocation="Toronto" />
+
+<EventCard EventName="Startup Summit"
+           EventDate="@DateTime.Now.AddDays(14)"
+           EventLocation="Vancouver" />
+
+<EventCard EventName="AI Innovation Meetup"
+           EventDate="@DateTime.Now.AddDays(21)"
+           EventLocation="Calgary" />
+
